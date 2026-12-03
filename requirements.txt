@@ -1,0 +1,5 @@
+fastapi
+httpx
+# Used by demo_env to load and validate configuration.
+pydantic-settings>=2.16.4
+uvicorn

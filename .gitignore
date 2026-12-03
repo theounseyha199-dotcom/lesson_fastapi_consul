@@ -1,0 +1,9 @@
+.venv/
+.idea/
+__pycache__/
+*.py[cod]
+.agents/
+.aws/
+.codex/
+.env
+!demo_env/.env
